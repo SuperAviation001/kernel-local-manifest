@@ -19,11 +19,11 @@
   </project>
 
   <!-- Track MediaTek Generic Kernel projects -->
-  <project remote="github" name="NothingOSS/android_kernel_6.1_nothing_mt6878" path="kernel-6.1" revision="mt6878/Tetris/v">
+  <project remote="github" name="NothingOSS/android_kernel_6.1_nothing_mt6878" path="kernel-6.1" revision="mt6878/Tetris/u">
     <linkfile src="build.config.constants" dest="build.config.constants" />
   </project>
-  <project remote="github" name="SuperAviation001/android_kernel_device_modules_6.1_nothing_mt6878" path="kernel_device_modules-6.1" revision="mt6878/Tetris/v">
+  <project remote="github" name="SuperAviation001/android_kernel_device_modules_6.1_nothing_mt6878" path="kernel_device_modules-6.1" revision="mt6878/Tetris/u">
     <linkfile src="build.config.mtk_kernel_device_modules" dest="build.config" />
   </project>
-  <project remote="github" name="NothingOSS/android_kernel_modules_nothing_mt6878" path="vendor/mediatek/kernel_modules" revision="mt6878/Tetris/v"/>
+  <project remote="github" name="NothingOSS/android_kernel_modules_nothing_mt6878" path="vendor/mediatek/kernel_modules" revision="mt6878/Tetris/u"/>
 </manifest>
